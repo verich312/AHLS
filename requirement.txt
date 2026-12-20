@@ -1,0 +1,12 @@
+# AHLS training and evaluation (Python 3.9, NVIDIA GPU, CUDA 12.1 build)
+# Install from the project root with: python -m pip install -r requirement.txt
+--extra-index-url https://download.pytorch.org/whl/cu121
+torch==2.3.0+cu121
+hydra-core==1.3.2
+omegaconf==2.3.0
+numpy==1.24.4
+scipy==1.10.1
+scikit-learn==1.3.2
+matplotlib==3.7.5
+seaborn==0.13.2
+pandas==2.0.3
